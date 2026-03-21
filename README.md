@@ -28,3 +28,5 @@ spring:
                         client-id: <google-client-id>
                         client-secret: <google-client-secret>
 ```
+
+### **NOTE**: GMail access stuff is added on the branch **feature/gmail-access**
