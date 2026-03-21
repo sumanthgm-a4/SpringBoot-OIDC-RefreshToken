@@ -9,7 +9,7 @@
 
 **Step-3**: **Google Login** -> Generate a client-id and client-secret from [Google Console's](https://console.cloud.google.com) API's & Services tab for an OAuth2 App. (Configure the app name shown on the consent screen in the **Branding** section)       
 
-**Step-4**: **GMail access** -> Add the below config and add a Test User GMail ID in the audience section of [Google Console's](https://console.cloud.google.com) **OAuth Consent Screen**. And add an appropriate controller for it.
+**Step-4**: **GMail access** -> Add the below config and add a Test User GMail ID in the audience section of [Google Console's](https://console.cloud.google.com) **OAuth Consent Screen**. And add an appropriate controller for it. (Mails only from this test reader could be accessed)
 
 **Step-5**: **Enable GMail API** -> Enable GMail API from the **Enabled APIs and Services** tab from [Google Console](https://console.cloud.google.com)
 
